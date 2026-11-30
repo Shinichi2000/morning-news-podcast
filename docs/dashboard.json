@@ -1,14 +1,18 @@
 {
-  "date": "2026-11-29",
-  "date_jp": "2026年11月29日日曜日",
-  "weekday_theme": "ロング・ビュー",
-  "rotating_segment": "今日の数字",
-  "spotlight": null,
+  "date": "2026-11-30",
+  "date_jp": "2026年11月30日月曜日",
+  "weekday_theme": "ウィークリー・プレビュー",
+  "rotating_segment": "保有銘柄スポットライト",
+  "spotlight": "エヌビディア",
   "is_rebalance_day": false,
   "audio": "podcast.mp3",
   "audio_generated": true,
-  "script_file": "script_2026-11-29.txt",
+  "script_file": "script_2026-11-30.txt",
   "recent_scripts": [
+    {
+      "date": "2026-11-30",
+      "file": "script_2026-11-30.txt"
+    },
     {
       "date": "2026-11-29",
       "file": "script_2026-11-29.txt"
@@ -32,13 +36,9 @@
     {
       "date": "2026-11-24",
       "file": "script_2026-11-24.txt"
-    },
-    {
-      "date": "2026-11-23",
-      "file": "script_2026-11-23.txt"
     }
   ],
-  "generated_at": "2026-11-29 10:55 JST",
+  "generated_at": "2026-11-30 11:31 JST",
   "market": [
     {
       "label": "S&P 500",
@@ -54,34 +54,34 @@
     },
     {
       "label": "日経平均",
-      "price": 58711.11,
-      "as_of": "2026-11-27",
+      "price": 59358.45,
+      "as_of": "2026-11-30",
       "stale": false
     },
     {
       "label": "ドル円",
-      "price": 159.51,
-      "as_of": "2026-11-28",
+      "price": 159.42,
+      "as_of": "2026-11-30",
       "stale": false
     },
     {
       "label": "WTI原油先物",
-      "price": 83.08,
-      "as_of": "2026-11-27",
+      "price": 83.46,
+      "as_of": "2026-11-29",
       "stale": false
     },
     {
       "label": "金先物",
-      "price": 3639.6,
-      "as_of": "2026-11-27",
+      "price": 3691.5,
+      "as_of": "2026-11-29",
       "stale": false
     }
   ],
-  "usdjpy": 159.51,
+  "usdjpy": 159.42,
   "totals": {
     "JPY": {
-      "market_value": 184080.0,
-      "pnl_amount": -33504.0,
+      "market_value": 186320.0,
+      "pnl_amount": -31264.0,
       "count": 2
     },
     "USD": {
@@ -90,7 +90,7 @@
       "count": 2
     }
   },
-  "total_jpy": 618040,
+  "total_jpy": 620035,
   "positions": [
     {
       "name": "純金上場信託",
@@ -98,19 +98,19 @@
       "thesis": "地政学ヘッジ",
       "currency": "JPY",
       "symbol": "¥",
-      "price": 17370.0,
+      "price": 17470.0,
       "cost": 22819,
       "shares": 8,
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "stale": false,
-      "pnl_pct": -23.9,
-      "market_value": 138960.0,
-      "pnl_amount": -43592.0,
+      "pnl_pct": -23.4,
+      "market_value": 139760.0,
+      "pnl_amount": -42792.0,
       "stop_loss": 19400,
       "take_profit": null,
       "note": "停戦崩壊リスクのヘッジ。比率25%超でリバランス",
-      "sl_gap_price": -2030.0,
-      "sl_gap_pct": -11.7,
+      "sl_gap_price": -1930.0,
+      "sl_gap_pct": -11.0,
       "sl_alert": true
     },
     {
@@ -167,19 +167,19 @@
       "thesis": "AI・半導体成長",
       "currency": "JPY",
       "symbol": "¥",
-      "price": 5640.0,
+      "price": 5820.0,
       "cost": 4379,
       "shares": 8,
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "stale": false,
-      "pnl_pct": 28.8,
-      "market_value": 45120.0,
-      "pnl_amount": 10088.0,
+      "pnl_pct": 32.9,
+      "market_value": 46560.0,
+      "pnl_amount": 11528.0,
       "stop_loss": 6130,
       "take_profit": null,
       "note": "S株。2/3利確済みの残り。来期ガイダンス未開示に注意",
-      "sl_gap_price": -490.0,
-      "sl_gap_pct": -8.7,
+      "sl_gap_price": -310.0,
+      "sl_gap_pct": -5.3,
       "sl_alert": true
     }
   ],
