@@ -1,14 +1,18 @@
 {
-  "date": "2026-12-25",
-  "date_jp": "2026年12月25日金曜日",
-  "weekday_theme": "ウィークリー・ラップアップ",
-  "rotating_segment": "クオート",
+  "date": "2026-12-26",
+  "date_jp": "2026年12月26日土曜日",
+  "weekday_theme": "リバランス・レビュー",
+  "rotating_segment": "コントラリアン",
   "spotlight": null,
   "is_rebalance_day": false,
   "audio": "podcast.mp3",
   "audio_generated": true,
-  "script_file": "script_2026-12-25.txt",
+  "script_file": "script_2026-12-26.txt",
   "recent_scripts": [
+    {
+      "date": "2026-12-26",
+      "file": "script_2026-12-26.txt"
+    },
     {
       "date": "2026-12-25",
       "file": "script_2026-12-25.txt"
@@ -32,13 +36,9 @@
     {
       "date": "2026-12-20",
       "file": "script_2026-12-20.txt"
-    },
-    {
-      "date": "2026-12-19",
-      "file": "script_2026-12-19.txt"
     }
   ],
-  "generated_at": "2026-12-25 10:08 JST",
+  "generated_at": "2026-12-26 09:58 JST",
   "market": [
     {
       "label": "S&P 500",
@@ -54,14 +54,14 @@
     },
     {
       "label": "日経平均",
-      "price": 60513.09,
-      "as_of": "2026-12-25",
+      "price": 60615.39,
+      "as_of": "2026-12-24",
       "stale": false
     },
     {
       "label": "ドル円",
-      "price": 161.88,
-      "as_of": "2026-12-25",
+      "price": 161.81,
+      "as_of": "2026-12-24",
       "stale": false
     },
     {
@@ -77,20 +77,20 @@
       "stale": false
     }
   ],
-  "usdjpy": 161.88,
+  "usdjpy": 161.81,
   "totals": {
     "JPY": {
-      "market_value": 183600.0,
-      "pnl_amount": -33984.0,
+      "market_value": 183464.0,
+      "pnl_amount": -34120.0,
       "count": 2
     },
     "USD": {
-      "market_value": 2706.54,
-      "pnl_amount": 262.14,
+      "market_value": 2725.35,
+      "pnl_amount": 280.95,
       "count": 2
     }
   },
-  "total_jpy": 621735,
+  "total_jpy": 624453,
   "positions": [
     {
       "name": "純金上場信託",
@@ -98,19 +98,19 @@
       "thesis": "地政学ヘッジ",
       "currency": "JPY",
       "symbol": "¥",
-      "price": 17480.0,
+      "price": 17450.0,
       "cost": 22819,
       "shares": 8,
       "as_of": "2026-12-25",
       "stale": false,
-      "pnl_pct": -23.4,
-      "market_value": 139840.0,
-      "pnl_amount": -42712.0,
+      "pnl_pct": -23.5,
+      "market_value": 139600.0,
+      "pnl_amount": -42952.0,
       "stop_loss": 19400,
       "take_profit": null,
       "note": "停戦崩壊リスクのヘッジ。比率25%超でリバランス",
-      "sl_gap_price": -1920.0,
-      "sl_gap_pct": -11.0,
+      "sl_gap_price": -1950.0,
+      "sl_gap_pct": -11.2,
       "sl_alert": true
     },
     {
@@ -119,22 +119,22 @@
       "thesis": "防衛・再エスカレーション",
       "currency": "USD",
       "symbol": "$",
-      "price": 620.56,
+      "price": 624.79,
       "cost": 452.9,
       "shares": 3,
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "stale": false,
-      "pnl_pct": 37.0,
-      "market_value": 1861.68,
-      "pnl_amount": 502.98,
+      "pnl_pct": 38.0,
+      "market_value": 1874.37,
+      "pnl_amount": 515.67,
       "stop_loss": 480,
       "take_profit": 720,
       "note": "Q2決算まで保有。再エスカレーション局面の中核",
-      "sl_gap_price": 140.56,
-      "sl_gap_pct": 22.7,
+      "sl_gap_price": 144.79,
+      "sl_gap_pct": 23.2,
       "sl_alert": false,
-      "tp_gap_price": 99.44,
-      "tp_gap_pct": 16.0,
+      "tp_gap_price": 95.21,
+      "tp_gap_pct": 15.2,
       "tp_alert": false
     },
     {
@@ -143,22 +143,22 @@
       "thesis": "AI・半導体成長",
       "currency": "USD",
       "symbol": "$",
-      "price": 140.81,
+      "price": 141.83,
       "cost": 180.95,
       "shares": 6,
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "stale": false,
-      "pnl_pct": -22.2,
-      "market_value": 844.86,
-      "pnl_amount": -240.84,
+      "pnl_pct": -21.6,
+      "market_value": 850.98,
+      "pnl_amount": -234.72,
       "stop_loss": 185,
       "take_profit": 250,
       "note": "AI需要の構造的成長",
-      "sl_gap_price": -44.19,
-      "sl_gap_pct": -31.4,
+      "sl_gap_price": -43.17,
+      "sl_gap_pct": -30.4,
       "sl_alert": true,
-      "tp_gap_price": 109.19,
-      "tp_gap_pct": 77.5,
+      "tp_gap_price": 108.17,
+      "tp_gap_pct": 76.3,
       "tp_alert": false
     },
     {
@@ -167,19 +167,19 @@
       "thesis": "AI・半導体成長",
       "currency": "JPY",
       "symbol": "¥",
-      "price": 5470.0,
+      "price": 5483.0,
       "cost": 4379,
       "shares": 8,
       "as_of": "2026-12-25",
       "stale": false,
-      "pnl_pct": 24.9,
-      "market_value": 43760.0,
-      "pnl_amount": 8728.0,
+      "pnl_pct": 25.2,
+      "market_value": 43864.0,
+      "pnl_amount": 8832.0,
       "stop_loss": 6130,
       "take_profit": null,
       "note": "S株。2/3利確済みの残り。来期ガイダンス未開示に注意",
-      "sl_gap_price": -660.0,
-      "sl_gap_pct": -12.1,
+      "sl_gap_price": -647.0,
+      "sl_gap_pct": -11.8,
       "sl_alert": true
     }
   ],
